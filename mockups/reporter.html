@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reporter (Citizen) — Mockups</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="page-header">
+  <a class="back" href="index.html">← All roles</a>
+  <h1>Reporter (Citizen) — Mobile Web Portal</h1>
+  <p>14 screens · Mobile-first PWA · The public captures & submits traffic violations</p>
+</div>
+
+<div class="role-tabs">
+  <a href="index.html">Overview</a>
+  <a class="active" href="reporter.html">Reporter</a>
+  <a href="police.html">Police / Admin</a>
+  <a href="offender.html">Offender</a>
+</div>
+
+<div class="section-sub" style="padding-top:16px;">
+  These are low-fidelity, clickable-style reference mockups showing layout, content, and flow for the design team.
+  All data is sample data. Frames represent a mobile phone viewport.
+</div>
+
+<div class="screens">
+
+  <!-- 1. Splash / Landing -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="phone-body" style="display:flex;flex-direction:column;justify-content:center;text-align:center;background:linear-gradient(160deg,#1f4e79,#2f6fb0);color:#fff;">
+        <div style="font-size:52px;">🚦</div>
+        <h2 style="margin:8px 0 4px;">RoadWatch</h2>
+        <p style="opacity:.9;font-size:13px;margin:0 6px 20px;">Be the extra eyes on the road. Report traffic violations, make roads safer.</p>
+        <div class="card" style="background:rgba(255,255,255,.12);border:none;color:#fff;text-align:left;font-size:12px;">
+          ✔ Capture violation in seconds<br>✔ Track your reports<br>✔ Help enforce road safety
+        </div>
+        <button class="btn accent mt" data-goto="num:2">Get Started</button>
+        <button class="btn ghost mt" style="background:rgba(255,255,255,.15);color:#fff;" data-goto="num:3">I already have an account</button>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">1</span>Splash / Landing</div>
+    <div class="screen-note">Value proposition + register/login CTA</div>
+  </div>
+
+  <!-- 2. Registration -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">← Create account</div>
+      <div class="phone-body">
+        <p class="small mb">Register with your mobile number. We'll send a one-time password (OTP) to verify.</p>
+        <div class="field"><label>Full name</label><input class="input" value="Rahul Sharma"></div>
+        <div class="field"><label>Mobile number</label><input class="input" value="+91 98765 43210"></div>
+        <div class="field"><label>Email (optional)</label><input class="input" placeholder="you@example.com"></div>
+        <div class="warn-box mb">⚠️ You are responsible for the accuracy of reports. False reports can lead to penalties.</div>
+        <label class="small"><input type="checkbox" checked> I agree to the <a href="#">Community Guidelines</a> & <a href="#">Terms</a></label>
+        <button class="btn mt" data-goto="num:2b">Send OTP</button>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">2</span>Registration (mobile + OTP)</div>
+    <div class="screen-note">OTP verification screen follows (4–6 digit entry)</div>
+  </div>
+
+  <!-- 2b. OTP entry -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">← Verify number</div>
+      <div class="phone-body" style="text-align:center;">
+        <div style="font-size:40px;margin-top:10px;">📩</div>
+        <p class="small">Enter the 6-digit code sent to<br><b>+91 98765 43210</b></p>
+        <div class="row" style="justify-content:center;margin:16px 0;">
+          <input class="input center" value="4" style="font-size:20px;"><input class="input center" value="2" style="font-size:20px;"><input class="input center" value="9" style="font-size:20px;"><input class="input center" value="1" style="font-size:20px;"><input class="input center" value="8" style="font-size:20px;"><input class="input center" value="5" style="font-size:20px;">
+        </div>
+        <button class="btn" data-goto="num:4">Verify & Continue</button>
+        <p class="small mt">Resend code in 00:24</p>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">2b</span>OTP Verification</div>
+    <div class="screen-note">Auto-read OTP where supported</div>
+  </div>
+
+  <!-- 3. Login -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="phone-body" style="display:flex;flex-direction:column;justify-content:center;">
+        <div class="center mb"><div style="font-size:44px;">🚦</div><b>Welcome back</b></div>
+        <div class="field"><label>Mobile number</label><input class="input" value="+91 98765 43210"></div>
+        <button class="btn" data-goto="num:4">Send OTP to Login</button>
+        <div class="divider"></div>
+        <p class="small center">New here? <a href="#">Create an account</a></p>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">3</span>Login</div>
+    <div class="screen-note">Passwordless OTP login</div>
+  </div>
+
+  <!-- 4. Home / Dashboard -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">RoadWatch <span class="icon-btn">🔔</span></div>
+      <div class="phone-body">
+        <p class="small">Hello, <b>Rahul</b> 👋</p>
+        <div class="card" style="background:linear-gradient(120deg,#1f4e79,#2f6fb0);color:#fff;border:none;">
+          <div class="small" style="color:#cfe3f6;">Your Trust Score</div>
+          <div style="font-size:30px;font-weight:800;">82 <span style="font-size:14px;">/100 · Trusted</span></div>
+          <div class="meter" style="background:rgba(255,255,255,.25);"><span style="width:82%;background:#ffd27a;"></span></div>
+        </div>
+        <button class="btn accent" style="padding:16px;font-size:16px;" data-goto="num:5">📷 Report a Violation</button>
+        <div class="stat-grid mt" style="grid-template-columns:repeat(3,1fr);">
+          <div class="stat"><div class="n">14</div><div class="l">Reported</div></div>
+          <div class="stat"><div class="n">9</div><div class="l">Verified</div></div>
+          <div class="stat"><div class="n">₹120</div><div class="l">Points</div></div>
+        </div>
+        <h4 class="mt">Recent reports</h4>
+        <div class="card tight">
+          <div class="list-row"><div class="thumb">🏍️</div><div class="grow"><div class="r-title">No Helmet</div><div class="r-sub">MH12 AB 1234 · 2h ago</div></div><span class="badge review">Review</span></div>
+          <div class="list-row"><div class="thumb">🚗</div><div class="grow"><div class="r-title">Signal Jump</div><div class="r-sub">MH14 CD 5678 · Yesterday</div></div><span class="badge fined">Fined</span></div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div class="tab active"><span class="ico">🏠</span>Home</div>
+        <div class="tab"><span class="ico">📋</span>My Reports</div>
+        <div class="tab"><span class="ico">🔔</span>Alerts</div>
+        <div class="tab"><span class="ico">👤</span>Profile</div>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">4</span>Home / Dashboard</div>
+    <div class="screen-note">Primary action + trust score + recent activity</div>
+  </div>
+
+  <!-- 5. Capture -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="phone-body" style="padding:0;background:#0d1b2a;display:flex;flex-direction:column;">
+        <div style="flex:1;position:relative;color:#fff;display:flex;align-items:center;justify-content:center;">
+          <div class="media tall" style="height:100%;width:100%;border-radius:0;">
+            <div><div class="cam">📷</div>Live camera view</div>
+            <div class="meta">📍 Capturing GPS + timestamp automatically · 📅 19 Jul 2026, 09:41:22</div>
+          </div>
+          <div style="position:absolute;top:10px;left:10px;right:10px;" class="warn-box">⚠️ Do NOT report while driving. Only capture as a passenger or pedestrian.</div>
+          <div style="position:absolute;top:70px;left:10px;"><span class="chip" style="background:rgba(255,255,255,.2);color:#fff;">📷 Photo</span><span class="chip" style="background:rgba(255,255,255,.1);color:#cfd8e3;">🎥 Video</span></div>
+        </div>
+        <div style="background:#0d1b2a;padding:16px;display:flex;align-items:center;justify-content:space-around;">
+          <span style="color:#cfd8e3;font-size:22px;">🖼️</span>
+          <div style="width:62px;height:62px;border-radius:50%;background:#fff;border:4px solid var(--accent);" data-goto="num:6"></div>
+          <span style="color:#cfd8e3;font-size:22px;">🔄</span>
+        </div>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">5</span>Capture (in-app camera)</div>
+    <div class="screen-note">In-browser capture; auto GPS+timestamp; safety warning</div>
+  </div>
+
+  <!-- 6. Report Details Form -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">← Violation details</div>
+      <div class="phone-body">
+        <div class="media mid mb"><div>🖼️ Captured photo</div><div class="meta">📍 18.52°N, 73.85°E · 19 Jul 09:41</div></div>
+        <div class="field"><label>Violation type *</label>
+          <select class="input filled"><option>Riding without helmet (V01)</option><option>No seatbelt (V02)</option><option>Signal / red-light jumping (V03)</option><option>Wrong-side driving (V04)</option><option>Triple riding (V05)</option><option>Mobile while driving (V06)</option><option>Illegal parking (V07)</option></select>
+        </div>
+        <div class="field"><label>Vehicle number plate *</label><input class="input filled" value="MH 12 AB 1234"><div class="hint">✨ Auto-detected — please verify</div></div>
+        <div class="field"><label>Location</label>
+          <div class="map" style="height:110px;"><div class="pin">📍</div><div class="addr">FC Road, Shivajinagar, Pune</div></div>
+          <div class="hint">Auto-detected — tap map to adjust</div>
+        </div>
+        <div class="field"><label>Notes (optional)</label><textarea class="input" rows="2" placeholder="e.g. rider had a child on lap, no helmet"></textarea></div>
+        <button class="btn" data-goto="num:7">Continue to Review</button>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">6</span>Report Details Form</div>
+    <div class="screen-note">Violation type, plate (OCR-assist), map location, notes</div>
+  </div>
+
+  <!-- 7. Review & Submit -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">← Review & submit</div>
+      <div class="phone-body">
+        <div class="media mid mb"><div>🖼️ Evidence preview</div></div>
+        <div class="card tight">
+          <div class="list-row"><div class="grow"><div class="r-sub">Violation</div><div class="r-title">Riding without helmet</div></div></div>
+          <div class="list-row"><div class="grow"><div class="r-sub">Vehicle</div><div class="r-title">MH 12 AB 1234</div></div></div>
+          <div class="list-row"><div class="grow"><div class="r-sub">Location</div><div class="r-title">FC Road, Pune</div></div></div>
+          <div class="list-row"><div class="grow"><div class="r-sub">Date & time</div><div class="r-title">19 Jul 2026, 09:41</div></div></div>
+        </div>
+        <div class="info-box mb">🔒 Your identity stays private. The offender will never see who reported them.</div>
+        <label class="small mb" style="display:block;"><input type="checkbox" checked> I confirm this evidence is genuine and unedited.</label>
+        <button class="btn success" data-goto="num:8">Submit Report</button>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">7</span>Review & Submit</div>
+    <div class="screen-note">Preview + integrity confirmation + privacy notice</div>
+  </div>
+
+  <!-- 8. Success -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="phone-body" style="display:flex;flex-direction:column;justify-content:center;text-align:center;">
+        <div style="font-size:58px;">✅</div>
+        <h2 style="margin:6px 0;">Report Submitted!</h2>
+        <p class="small">Thank you for making roads safer. Traffic police will review your report.</p>
+        <div class="card mt"><div class="small">Reference ID</div><div style="font-size:20px;font-weight:800;color:var(--primary);">RW-2026-084213</div></div>
+        <div class="success-box mt">You'll be notified as the status changes. Verified reports boost your Trust Score.</div>
+        <button class="btn mt" data-goto="num:10">Track this Report</button>
+        <button class="btn ghost mt" data-goto="num:4">Back to Home</button>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">8</span>Submission Success</div>
+    <div class="screen-note">Unique Report Reference ID issued</div>
+  </div>
+
+  <!-- 9. My Reports list -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">My Reports <span class="icon-btn">⚙️</span></div>
+      <div class="phone-body">
+        <div class="mb"><span class="chip" style="background:var(--primary);color:#fff;">All</span><span class="chip">Review</span><span class="chip">Verified</span><span class="chip">Fined</span><span class="chip">Rejected</span></div>
+        <div class="card tight">
+          <div class="list-row" data-goto="num:10"><div class="thumb">🏍️</div><div class="grow"><div class="r-title">No Helmet · RW-084213</div><div class="r-sub">MH12 AB 1234 · 2h ago</div></div><span class="badge review">Review</span></div>
+          <div class="list-row"><div class="thumb">🚗</div><div class="grow"><div class="r-title">Signal Jump · RW-084001</div><div class="r-sub">MH14 CD 5678 · Yesterday</div></div><span class="badge fined">Fined</span></div>
+          <div class="list-row"><div class="thumb">🅿️</div><div class="grow"><div class="r-title">No Parking · RW-083770</div><div class="r-sub">MH01 XY 9090 · 2 days ago</div></div><span class="badge verified">Verified</span></div>
+          <div class="list-row"><div class="thumb">🛵</div><div class="grow"><div class="r-title">Triple Riding · RW-083500</div><div class="r-sub">MH12 GH 2244 · 4 days ago</div></div><span class="badge rejected">Rejected</span></div>
+          <div class="list-row"><div class="thumb">📱</div><div class="grow"><div class="r-title">Mobile Driving · RW-083120</div><div class="r-sub">MH20 KL 7788 · 1 wk ago</div></div><span class="badge submitted">Submitted</span></div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div class="tab"><span class="ico">🏠</span>Home</div>
+        <div class="tab active"><span class="ico">📋</span>My Reports</div>
+        <div class="tab"><span class="ico">🔔</span>Alerts</div>
+        <div class="tab"><span class="ico">👤</span>Profile</div>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">9</span>My Reports List</div>
+    <div class="screen-note">Filterable list with status badges</div>
+  </div>
+
+  <!-- 10. Status tracker -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">← Report RW-084001</div>
+      <div class="phone-body">
+        <div class="media mid mb"><div>🖼️ Your evidence</div></div>
+        <div class="card tight mb">
+          <div class="list-row"><div class="grow"><div class="r-sub">Violation</div><div class="r-title">Signal Jumping</div></div><span class="badge fined">Fined</span></div>
+          <div class="list-row"><div class="grow"><div class="r-sub">Vehicle</div><div class="r-title">MH14 CD 5678</div></div></div>
+        </div>
+        <h4>Status timeline</h4>
+        <ul class="timeline">
+          <li class="done"><b>Submitted</b><div class="t-time">18 Jul, 08:12</div></li>
+          <li class="done"><b>Under Review</b><div class="t-time">18 Jul, 10:40 — Officer assigned</div></li>
+          <li class="done"><b>Verified</b><div class="t-time">18 Jul, 14:05 — Evidence accepted</div></li>
+          <li class="active"><b>Fine Issued</b><div class="t-time">18 Jul, 14:20 — Challan ₹1,000</div></li>
+          <li><b>Closed</b><div class="t-time">Pending payment by offender</div></li>
+        </ul>
+        <div class="success-box">🎉 +10 points added to your Trust Score for this verified report.</div>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">10</span>Report Detail / Status Tracker</div>
+    <div class="screen-note">Full lifecycle timeline view</div>
+  </div>
+
+  <!-- 11. Notifications -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">Notifications</div>
+      <div class="phone-body">
+        <div class="card tight" style="border-left:3px solid var(--success);"><b class="small">✅ Report Verified</b><div class="small">RW-083770 (No Parking) was verified by traffic police.</div><div class="t-time small">10 min ago</div></div>
+        <div class="card tight" style="border-left:3px solid #6b3fb0;"><b class="small">💸 Fine Issued</b><div class="small">A challan of ₹1,000 was issued for RW-084001.</div><div class="t-time small">1 h ago</div></div>
+        <div class="card tight" style="border-left:3px solid var(--danger);"><b class="small">❌ Report Rejected</b><div class="small">RW-083500 was rejected: number plate not clearly visible.</div><div class="t-time small">4 days ago</div></div>
+        <div class="card tight" style="border-left:3px solid var(--primary);"><b class="small">⭐ Trust Score up</b><div class="small">Your score increased to 82. Keep it up!</div><div class="t-time small">4 days ago</div></div>
+      </div>
+      <div class="tabbar">
+        <div class="tab"><span class="ico">🏠</span>Home</div>
+        <div class="tab"><span class="ico">📋</span>My Reports</div>
+        <div class="tab active"><span class="ico">🔔</span>Alerts</div>
+        <div class="tab"><span class="ico">👤</span>Profile</div>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">11</span>Notifications</div>
+    <div class="screen-note">Status changes via push/SMS/email</div>
+  </div>
+
+  <!-- 12. Profile & Trust Score -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">Profile</div>
+      <div class="phone-body">
+        <div class="center mb"><div style="width:66px;height:66px;border-radius:50%;background:var(--primary);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:26px;">RS</div><div><b>Rahul Sharma</b></div><div class="small">+91 98765 43210 · Verified ✔</div></div>
+        <div class="card">
+          <div class="small">Trust Score · <b>Trusted tier</b></div>
+          <div style="font-size:28px;font-weight:800;color:var(--primary);">82<span style="font-size:13px;">/100</span></div>
+          <div class="meter"><span style="width:82%;"></span></div>
+          <div class="hint">Higher trust = faster review of your reports.</div>
+        </div>
+        <div class="stat-grid" style="grid-template-columns:repeat(2,1fr);">
+          <div class="stat"><div class="n">9</div><div class="l">Verified reports</div></div>
+          <div class="stat"><div class="n">2</div><div class="l">Rejected</div></div>
+        </div>
+        <div class="card tight mt">
+          <div class="list-row"><div class="grow">🆔 Verify Aadhaar/DL (higher tier)</div><span>›</span></div>
+          <div class="list-row"><div class="grow">🌐 Language</div><span class="small">English ›</span></div>
+          <div class="list-row" data-goto="num:13"><div class="grow">📜 Community Guidelines</div><span>›</span></div>
+          <div class="list-row"><div class="grow">🚪 Log out</div><span>›</span></div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div class="tab"><span class="ico">🏠</span>Home</div>
+        <div class="tab"><span class="ico">📋</span>My Reports</div>
+        <div class="tab"><span class="ico">🔔</span>Alerts</div>
+        <div class="tab active"><span class="ico">👤</span>Profile</div>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">12</span>Profile & Trust Score</div>
+    <div class="screen-note">Reputation, stats, optional KYC upgrade</div>
+  </div>
+
+  <!-- 13. Guidelines -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">← Community Guidelines</div>
+      <div class="phone-body">
+        <div class="warn-box mb">⚠️ Safety first: Never capture while driving. Report only as a passenger or pedestrian.</div>
+        <h4>Do</h4>
+        <div class="card tight small">
+          ✔ Capture clear photos/videos showing the violation & plate<br>
+          ✔ Report genuine violations only<br>
+          ✔ Use in-app camera for valid evidence
+        </div>
+        <h4>Don't</h4>
+        <div class="card tight small">
+          ✘ Report personal enemies falsely<br>
+          ✘ Edit or fabricate evidence<br>
+          ✘ Submit blurry / unclear media
+        </div>
+        <div class="danger-box card tight" style="background:var(--danger-bg);color:var(--danger);">
+          <b>Penalties for false reports:</b> warnings → temporary suspension → permanent ban. Fabricated evidence may be referred for legal action.
+        </div>
+        <button class="btn mt" data-goto="num:4">I Understand</button>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">13</span>Community Guidelines / Safety</div>
+    <div class="screen-note">Anti-abuse rules + consequences</div>
+  </div>
+
+  <!-- 14. Rewards -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">← Rewards & Points <span class="chip" style="margin:0 0 0 auto;">Optional</span></div>
+      <div class="phone-body">
+        <div class="card" style="background:linear-gradient(120deg,#ff7a00,#ffab52);color:#fff;border:none;">
+          <div class="small" style="color:#fff8ef;">Total points earned</div>
+          <div style="font-size:32px;font-weight:800;">1,240</div>
+          <div class="small">≈ ₹120 in civic rewards</div>
+        </div>
+        <div class="info-box mb">Points are awarded only for <b>verified & fined</b> reports — to keep the system fair.</div>
+        <h4>How to earn</h4>
+        <div class="card tight small">
+          <div class="list-row"><div class="grow">Verified report</div><b>+10</b></div>
+          <div class="list-row"><div class="grow">Report leads to fine</div><b>+20</b></div>
+          <div class="list-row"><div class="grow">High-quality video evidence</div><b>+5</b></div>
+        </div>
+        <h4>Redeem</h4>
+        <div class="card tight small">
+          <div class="list-row"><div class="grow">🎖️ Civic Contributor Badge</div><span class="btn sm ghost">500 pts</span></div>
+          <div class="list-row"><div class="grow">🚌 Transport voucher</div><span class="btn sm ghost">1000 pts</span></div>
+        </div>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">14</span>Rewards / Points (optional)</div>
+    <div class="screen-note">Gamification — rewards only for verified reports</div>
+  </div>
+
+</div>
+<script src="flow.js"></script>
+</body>
+</html>

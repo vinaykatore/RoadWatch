@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Police / Admin Portal — Mockups</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="page-header">
+  <a class="back" href="index.html">← All roles</a>
+  <h1>Police / Admin — Enforcement Portal</h1>
+  <p>11 screens · Desktop web · Officers review evidence, verify & issue challans; supervisors manage & analyze</p>
+</div>
+
+<div class="role-tabs">
+  <a href="index.html">Overview</a>
+  <a href="reporter.html">Reporter</a>
+  <a class="active" href="police.html">Police / Admin</a>
+  <a href="offender.html">Offender</a>
+</div>
+
+<div class="section-sub" style="padding-top:16px;">
+  Desktop reference mockups for the officer/supervisor workflow. Sample data only. Every enforcement action requires a human officer — no auto-fining in v1.
+</div>
+
+<div class="screens" style="gap:44px 30px;">
+
+  <!-- 15. Login + MFA -->
+  <div class="screen-wrap">
+    <div class="desktop" style="width:520px;">
+      <div class="browser-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">enforce.roadwatch.gov.in/login</span></div>
+      <div style="display:flex;height:360px;">
+        <div style="flex:1;background:linear-gradient(160deg,#1f4e79,#2f6fb0);color:#fff;padding:30px;display:flex;flex-direction:column;justify-content:center;">
+          <div style="font-size:40px;">🚦</div><h2 style="margin:6px 0;">RoadWatch<br>Enforcement</h2><p class="small" style="color:#cfe3f6;">Official traffic police portal. Authorized access only.</p>
+        </div>
+        <div style="flex:1;padding:30px;">
+          <h4>Officer sign in</h4>
+          <div class="field"><label>Official ID / SSO</label><input class="input" value="TP-PUN-2291"></div>
+          <div class="field"><label>Password</label><input class="input" type="password" value="········"></div>
+          <div class="field"><label>MFA code (Authenticator)</label><input class="input" value="•••  •••"></div>
+          <button class="btn" data-goto="num:16">Secure Login</button>
+          <p class="hint center mt">🔒 Access is logged & audited</p>
+        </div>
+      </div>
+    </div>
+    <div class="screen-label"><span class="screen-num">15</span>Login (with MFA)</div>
+    <div class="screen-note">Govt SSO + multi-factor auth, audited</div>
+  </div>
+
+  <!-- 16. Reports Queue / Dashboard -->
+  <div class="screen-wrap">
+    <div class="desktop">
+      <div class="browser-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">enforce.roadwatch.gov.in/queue</span></div>
+      <div class="admin-shell">
+        <div class="sidebar">
+          <div class="brand">🚦 RoadWatch</div>
+          <div class="nav-item active">📥 Reports Queue</div>
+          <div class="nav-item">🗺️ Map View</div>
+          <div class="nav-item">⚖️ Disputes</div>
+          <div class="nav-item">📊 Analytics</div>
+          <div class="nav-item">⚙️ Configuration</div>
+          <div class="nav-item">👮 Officers</div>
+          <div class="nav-item">📜 Audit Log</div>
+        </div>
+        <div class="admin-main">
+          <div class="admin-topbar"><div class="title">Reports Queue</div><span class="badge review">18 pending</span><div class="spacer"></div><span class="small">Jurisdiction: Pune City ▾</span><span class="small">👮 Insp. Deshmukh ▾</span></div>
+          <div class="admin-content">
+            <div class="stat-grid mb">
+              <div class="stat"><div class="n">18</div><div class="l">Pending review</div></div>
+              <div class="stat"><div class="n">142</div><div class="l">Verified today</div></div>
+              <div class="stat"><div class="n">₹1.4L</div><div class="l">Fines today</div></div>
+              <div class="stat"><div class="n">7%</div><div class="l">Rejection rate</div></div>
+            </div>
+            <div class="mb">
+              <span class="chip" style="background:var(--primary);color:#fff;">All</span><span class="chip">🏍️ Helmet</span><span class="chip">🚦 Signal</span><span class="chip">🅿️ Parking</span><span class="chip">↩️ Wrong-side</span>
+              <span class="chip" style="float:right;">🔎 High-trust reporters first</span>
+            </div>
+            <table class="tbl">
+              <tr><th>Ref</th><th>Violation</th><th>Vehicle</th><th>Location</th><th>Reporter</th><th>Time</th><th>Status</th><th></th></tr>
+              <tr><td>RW-084213</td><td>🏍️ No Helmet</td><td>MH12 AB 1234</td><td>FC Road</td><td>⭐ Trusted (82)</td><td>2h</td><td><span class="badge submitted">New</span></td><td><span class="btn sm" data-goto="num:17">Review</span></td></tr>
+              <tr><td>RW-084210</td><td>🚦 Signal Jump</td><td>MH14 CD 5678</td><td>JM Road</td><td>⭐ Trusted (90)</td><td>2h</td><td><span class="badge submitted">New</span></td><td><span class="btn sm">Review</span></td></tr>
+              <tr><td>RW-084205</td><td>↩️ Wrong-side</td><td>MH01 XY 9090</td><td>Baner</td><td>🟡 New (40)</td><td>3h</td><td><span class="badge review">Review</span></td><td><span class="btn sm">Review</span></td></tr>
+              <tr><td>RW-084199</td><td>📱 Mobile use</td><td>MH20 KL 7788</td><td>Kothrud</td><td>⭐ Trusted (76)</td><td>4h</td><td><span class="badge review">Review</span></td><td><span class="btn sm">Review</span></td></tr>
+              <tr><td>RW-084190</td><td>🅿️ No Parking</td><td>MH12 GH 2244</td><td>MG Road</td><td>🟡 New (35)</td><td>5h</td><td><span class="badge review">Review</span></td><td><span class="btn sm">Review</span></td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="screen-label"><span class="screen-num">16</span>Reports Queue / Dashboard</div>
+    <div class="screen-note">Filterable triage queue with KPIs & priority</div>
+  </div>
+
+  <!-- 17. Report Review Detail -->
+  <div class="screen-wrap">
+    <div class="desktop">
+      <div class="browser-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">enforce.roadwatch.gov.in/report/RW-084213</span></div>
+      <div class="admin-shell">
+        <div class="sidebar">
+          <div class="brand">🚦 RoadWatch</div>
+          <div class="nav-item active">📥 Reports Queue</div>
+          <div class="nav-item">🗺️ Map View</div>
+          <div class="nav-item">⚖️ Disputes</div>
+          <div class="nav-item">📊 Analytics</div>
+          <div class="nav-item">⚙️ Configuration</div>
+          <div class="nav-item">👮 Officers</div>
+          <div class="nav-item">📜 Audit Log</div>
+        </div>
+        <div class="admin-main">
+          <div class="admin-topbar"><div class="title">← Review RW-084213</div><span class="badge submitted">New</span><div class="spacer"></div><span class="small">Reporter: ⭐ Trusted (82) · identity masked</span></div>
+          <div class="admin-content">
+            <div style="display:flex;gap:16px;">
+              <div style="flex:1.3;">
+                <div class="media tall mb"><div><div class="cam">🖼️</div>Evidence photo (zoomable)</div><div class="meta">📍 18.520°N, 73.855°E · 📅 19 Jul 2026 09:41:22 · 📱 in-app capture · #️⃣ hash verified ✔</div></div>
+                <div class="row"><span class="chip">🖼️ Photo 1</span><span class="chip">🎥 Video 5s</span><span class="chip">🗺️ On map</span></div>
+              </div>
+              <div style="flex:1;">
+                <div class="card">
+                  <h4>Violation</h4>
+                  <div class="field"><label>Type</label><select class="input filled"><option>Riding without helmet (V01)</option><option>Triple riding (V05)</option></select></div>
+                  <div class="field"><label>Vehicle number</label><input class="input filled" value="MH 12 AB 1234"></div>
+                  <div class="field"><label>Fine amount</label><input class="input filled" value="₹ 1,000"></div>
+                </div>
+                <div class="card tight">
+                  <div class="small">✔ GPS matches capture location</div>
+                  <div class="small">✔ Timestamp within 3h of submission</div>
+                  <div class="small">✔ Media hash intact (untampered)</div>
+                  <div class="small">✔ No duplicate reports found</div>
+                </div>
+                <button class="btn success mb" data-goto="num:19">✔ Verify & Issue Challan</button>
+                <div class="btn-row"><button class="btn ghost sm" style="flex:1;">Request info</button><button class="btn danger sm" style="flex:1;" data-goto="num:20">Reject</button><button class="btn ghost sm" style="flex:1;">Duplicate</button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="screen-label"><span class="screen-num">17</span>Report Review Detail</div>
+    <div class="screen-note">Evidence viewer, metadata checks, action buttons</div>
+  </div>
+
+  <!-- 18. Vehicle / RC verification -->
+  <div class="screen-wrap">
+    <div class="desktop">
+      <div class="browser-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">enforce.roadwatch.gov.in/report/RW-084213/vehicle</span></div>
+      <div class="admin-shell">
+        <div class="sidebar"><div class="brand">🚦 RoadWatch</div><div class="nav-item active">📥 Reports Queue</div><div class="nav-item">🗺️ Map View</div><div class="nav-item">⚖️ Disputes</div><div class="nav-item">📊 Analytics</div><div class="nav-item">⚙️ Configuration</div><div class="nav-item">👮 Officers</div><div class="nav-item">📜 Audit Log</div></div>
+        <div class="admin-main">
+          <div class="admin-topbar"><div class="title">Vehicle Verification — MH 12 AB 1234</div><span class="badge verified">Vahan match ✔</span></div>
+          <div class="admin-content">
+            <div class="info-box mb">🔗 Fetched from Vahan / Parivahan (RTO) registry in real time.</div>
+            <div style="display:flex;gap:16px;">
+              <div class="card" style="flex:1;">
+                <h4>Registration details</h4>
+                <table class="tbl">
+                  <tr><td>Owner name</td><td><b>S. Kulkarni</b> (masked to reporter)</td></tr>
+                  <tr><td>Vehicle class</td><td>Motorcycle (2W)</td></tr>
+                  <tr><td>Make / Model</td><td>Honda Activa</td></tr>
+                  <tr><td>Reg. date</td><td>14 Mar 2021</td></tr>
+                  <tr><td>Insurance</td><td><span class="badge verified">Valid</span></td></tr>
+                  <tr><td>PUC</td><td><span class="badge rejected">Expired</span></td></tr>
+                </table>
+              </div>
+              <div class="card" style="flex:1;">
+                <h4>Prior history</h4>
+                <div class="small mb">This vehicle has <b>2 prior challans</b> in last 12 months.</div>
+                <table class="tbl">
+                  <tr><th>Date</th><th>Violation</th><th>Status</th></tr>
+                  <tr><td>02 May 26</td><td>Signal jump</td><td><span class="badge paid">Paid</span></td></tr>
+                  <tr><td>18 Jan 26</td><td>No helmet</td><td><span class="badge paid">Paid</span></td></tr>
+                </table>
+                <div class="warn-box mt">⚠️ Repeat offender — consider higher penalty slab.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="screen-label"><span class="screen-num">18</span>Vehicle / RC Verification</div>
+    <div class="screen-note">Vahan lookup + prior violation history</div>
+  </div>
+
+  <!-- 19. Issue Challan confirmation -->
+  <div class="screen-wrap">
+    <div class="desktop" style="width:520px;">
+      <div class="browser-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">enforce.roadwatch.gov.in/challan/new</span></div>
+      <div style="padding:26px;background:var(--bg);height:380px;">
+        <h3 style="margin-top:0;">Issue Challan — Confirm</h3>
+        <div class="card">
+          <table class="tbl">
+            <tr><td>Report</td><td>RW-084213</td></tr>
+            <tr><td>Vehicle</td><td>MH 12 AB 1234</td></tr>
+            <tr><td>Violation</td><td>Riding without helmet (V01)</td></tr>
+            <tr><td>Fine amount</td><td><b>₹ 1,000</b></td></tr>
+            <tr><td>Issued by</td><td>Insp. Deshmukh (TP-PUN-2291)</td></tr>
+          </table>
+        </div>
+        <div class="info-box mb">Challan will be pushed to the <b>e-Challan / RTO</b> system and SMS sent to the registered owner.</div>
+        <label class="small mb" style="display:block;"><input type="checkbox" checked> I confirm evidence is valid & sufficient for this challan.</label>
+        <div class="btn-row"><button class="btn success" style="flex:2;" data-goto="num:16">Confirm & Issue Challan</button><button class="btn ghost" style="flex:1;" data-goto="prev">Cancel</button></div>
+      </div>
+    </div>
+    <div class="screen-label"><span class="screen-num">19</span>Issue Challan Confirmation</div>
+    <div class="screen-note">Human confirmation → pushes to e-Challan</div>
+  </div>
+
+  <!-- 20. Reject / Duplicate handling -->
+  <div class="screen-wrap">
+    <div class="desktop" style="width:520px;">
+      <div class="browser-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">enforce.roadwatch.gov.in/report/RW-083500/reject</span></div>
+      <div style="padding:26px;background:var(--bg);height:380px;">
+        <h3 style="margin-top:0;">Reject Report — RW-083500</h3>
+        <div class="field"><label>Rejection reason *</label>
+          <select class="input filled"><option>Number plate not clearly visible</option><option>Evidence insufficient to prove violation</option><option>Image appears edited / tampered</option><option>Not a valid violation</option><option>Wrong location / jurisdiction</option><option>Duplicate of existing report</option></select>
+        </div>
+        <div class="field"><label>Note to reporter (optional)</label><textarea class="input" rows="3">Please capture the number plate clearly in future reports.</textarea></div>
+        <div class="warn-box mb">This will affect the reporter's Trust Score. Repeated false/invalid reports may trigger suspension.</div>
+        <div class="card tight small mb"><b>Duplicate check:</b> No duplicates found for MH12 GH 2244 in this time window. <a href="#">Mark as duplicate instead</a></div>
+        <div class="btn-row"><button class="btn danger" style="flex:2;" data-goto="num:16">Confirm Rejection</button><button class="btn ghost" style="flex:1;" data-goto="prev">Back</button></div>
+      </div>
+    </div>
+    <div class="screen-label"><span class="screen-num">20</span>Reject / Duplicate Handling</div>
+    <div class="screen-note">Reason codes + trust-score impact warning</div>
+  </div>
+
+  <!-- 21. Disputes management -->
+  <div class="screen-wrap">
+    <div class="desktop">
+      <div class="browser-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">enforce.roadwatch.gov.in/disputes</span></div>
+      <div class="admin-shell">
+        <div class="sidebar"><div class="brand">🚦 RoadWatch</div><div class="nav-item">📥 Reports Queue</div><div class="nav-item">🗺️ Map View</div><div class="nav-item active">⚖️ Disputes</div><div class="nav-item">📊 Analytics</div><div class="nav-item">⚙️ Configuration</div><div class="nav-item">👮 Officers</div><div class="nav-item">📜 Audit Log</div></div>
+        <div class="admin-main">
+          <div class="admin-topbar"><div class="title">Disputes</div><span class="badge review">5 open</span></div>
+          <div class="admin-content">
+            <div style="display:flex;gap:16px;">
+              <div style="flex:1;">
+                <table class="tbl">
+                  <tr><th>Challan</th><th>Vehicle</th><th>Reason</th><th>Status</th></tr>
+                  <tr style="background:#f7fafc;"><td>CH-55120</td><td>MH14 CD 5678</td><td>Wasn't me driving</td><td><span class="badge review">Open</span></td></tr>
+                  <tr><td>CH-55098</td><td>MH01 XY 9090</td><td>Signal was yellow</td><td><span class="badge review">Open</span></td></tr>
+                  <tr><td>CH-55044</td><td>MH20 KL 7788</td><td>Wrong plate read</td><td><span class="badge grey">Reviewing</span></td></tr>
+                </table>
+              </div>
+              <div class="card" style="flex:1;">
+                <h4>Dispute CH-55120</h4>
+                <div class="media mid mb"><div>🖼️ Original evidence</div></div>
+                <div class="small mb"><b>Offender's claim:</b> "The vehicle was with my brother that day, I was not driving."</div>
+                <div class="field"><label>Officer decision</label><select class="input filled"><option>Uphold challan (evidence valid)</option><option>Overturn challan</option><option>Request more info from offender</option></select></div>
+                <div class="btn-row"><button class="btn success sm">Uphold</button><button class="btn danger sm">Overturn</button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="screen-label"><span class="screen-num">21</span>Disputes Management</div>
+    <div class="screen-note">Due-process: review & resolve offender appeals</div>
+  </div>
+
+  <!-- 22. Analytics -->
+  <div class="screen-wrap">
+    <div class="desktop">
+      <div class="browser-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">enforce.roadwatch.gov.in/analytics</span></div>
+      <div class="admin-shell">
+        <div class="sidebar"><div class="brand">🚦 RoadWatch</div><div class="nav-item">📥 Reports Queue</div><div class="nav-item">🗺️ Map View</div><div class="nav-item">⚖️ Disputes</div><div class="nav-item active">📊 Analytics</div><div class="nav-item">⚙️ Configuration</div><div class="nav-item">👮 Officers</div><div class="nav-item">📜 Audit Log</div></div>
+        <div class="admin-main">
+          <div class="admin-topbar"><div class="title">Analytics & Insights</div><div class="spacer"></div><span class="small">Last 30 days ▾</span></div>
+          <div class="admin-content">
+            <div class="stat-grid mb">
+              <div class="stat"><div class="n">3,410</div><div class="l">Reports</div><div class="d up">▲ 12%</div></div>
+              <div class="stat"><div class="n">78%</div><div class="l">Verified</div><div class="d up">▲ 4%</div></div>
+              <div class="stat"><div class="n">₹28.4L</div><div class="l">Fines issued</div><div class="d up">▲ 18%</div></div>
+              <div class="stat"><div class="n">6.5%</div><div class="l">False reports</div><div class="d down">▼ 2%</div></div>
+            </div>
+            <div style="display:flex;gap:16px;">
+              <div class="card" style="flex:1.3;"><h4>Reports by day</h4>
+                <div class="bars"><div class="bar" style="height:50%"><span>Mon</span></div><div class="bar" style="height:70%"><span>Tue</span></div><div class="bar" style="height:60%"><span>Wed</span></div><div class="bar" style="height:85%"><span>Thu</span></div><div class="bar" style="height:100%"><span>Fri</span></div><div class="bar" style="height:75%"><span>Sat</span></div><div class="bar" style="height:40%"><span>Sun</span></div></div>
+              </div>
+              <div class="card" style="flex:1;"><h4>Top violation types</h4>
+                <div class="small"><div class="list-row"><div class="grow">🏍️ No helmet</div><b>32%</b></div><div class="list-row"><div class="grow">🚦 Signal jump</div><b>24%</b></div><div class="list-row"><div class="grow">🅿️ Illegal parking</div><b>18%</b></div><div class="list-row"><div class="grow">📱 Mobile use</div><b>14%</b></div><div class="list-row"><div class="grow">↩️ Wrong-side</div><b>12%</b></div></div>
+              </div>
+            </div>
+            <div class="card"><h4>Violation hotspots</h4><div class="map" style="height:120px;"><div class="pin" style="left:30%">📍</div><div class="pin" style="left:55%;top:60%">📍</div><div class="pin" style="left:72%;top:35%">📍</div><div class="addr">Top hotspot: FC Road junction — 210 reports</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="screen-label"><span class="screen-num">22</span>Analytics Dashboard</div>
+    <div class="screen-note">Trends, hotspots, officer stats (supervisor)</div>
+  </div>
+
+  <!-- 23. Configuration -->
+  <div class="screen-wrap">
+    <div class="desktop">
+      <div class="browser-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">enforce.roadwatch.gov.in/config</span></div>
+      <div class="admin-shell">
+        <div class="sidebar"><div class="brand">🚦 RoadWatch</div><div class="nav-item">📥 Reports Queue</div><div class="nav-item">🗺️ Map View</div><div class="nav-item">⚖️ Disputes</div><div class="nav-item">📊 Analytics</div><div class="nav-item active">⚙️ Configuration</div><div class="nav-item">👮 Officers</div><div class="nav-item">📜 Audit Log</div></div>
+        <div class="admin-main">
+          <div class="admin-topbar"><div class="title">Configuration — Violations & Fines</div><div class="spacer"></div><button class="btn sm">+ Add violation type</button></div>
+          <div class="admin-content">
+            <div class="warn-box mb">⚠️ Fine amounts must align with the Motor Vehicles Act. Changes are audit-logged.</div>
+            <table class="tbl">
+              <tr><th>Code</th><th>Violation</th><th>Fine (₹)</th><th>Evidence</th><th>Auto-route to field?</th><th></th></tr>
+              <tr><td>V01</td><td>Riding without helmet</td><td>1,000</td><td>Photo</td><td>No</td><td><span class="btn sm ghost">Edit</span></td></tr>
+              <tr><td>V03</td><td>Signal / red-light jump</td><td>1,000–5,000</td><td>Video</td><td>No</td><td><span class="btn sm ghost">Edit</span></td></tr>
+              <tr><td>V08</td><td>Overspeeding</td><td>1,000–2,000</td><td>Video</td><td><span class="badge warning">Yes</span></td><td><span class="btn sm ghost">Edit</span></td></tr>
+              <tr><td>V12</td><td>Drunk driving</td><td>—</td><td>Report only</td><td><span class="badge warning">Yes</span></td><td><span class="btn sm ghost">Edit</span></td></tr>
+            </table>
+            <div class="row mt">
+              <div class="card"><h4>Trust & abuse rules</h4><div class="small"><div class="list-row"><div class="grow">Rejections before suspension</div><b>3</b></div><div class="list-row"><div class="grow">Auto-priority for trust ≥</div><b>70</b></div><div class="list-row"><div class="grow">Media retention</div><b>180 days</b></div></div></div>
+              <div class="card"><h4>Jurisdictions</h4><div class="small"><span class="chip">Pune City</span><span class="chip">PCMC</span><span class="chip">Pune Rural</span><span class="chip">+ Add</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="screen-label"><span class="screen-num">23</span>Configuration</div>
+    <div class="screen-note">Violation types, fines, trust rules, jurisdictions</div>
+  </div>
+
+  <!-- 24. Officer / User management -->
+  <div class="screen-wrap">
+    <div class="desktop">
+      <div class="browser-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">enforce.roadwatch.gov.in/officers</span></div>
+      <div class="admin-shell">
+        <div class="sidebar"><div class="brand">🚦 RoadWatch</div><div class="nav-item">📥 Reports Queue</div><div class="nav-item">🗺️ Map View</div><div class="nav-item">⚖️ Disputes</div><div class="nav-item">📊 Analytics</div><div class="nav-item">⚙️ Configuration</div><div class="nav-item active">👮 Officers</div><div class="nav-item">📜 Audit Log</div></div>
+        <div class="admin-main">
+          <div class="admin-topbar"><div class="title">Officer Management</div><div class="spacer"></div><button class="btn sm">+ Add officer</button></div>
+          <div class="admin-content">
+            <table class="tbl">
+              <tr><th>Officer ID</th><th>Name</th><th>Role</th><th>Jurisdiction</th><th>Reviewed (30d)</th><th>Status</th><th></th></tr>
+              <tr><td>TP-PUN-2291</td><td>Insp. Deshmukh</td><td>Reviewer</td><td>Pune City</td><td>420</td><td><span class="badge verified">Active</span></td><td><span class="btn sm ghost">Manage</span></td></tr>
+              <tr><td>TP-PUN-2288</td><td>SI Pawar</td><td>Reviewer</td><td>Kothrud</td><td>318</td><td><span class="badge verified">Active</span></td><td><span class="btn sm ghost">Manage</span></td></tr>
+              <tr><td>TP-PUN-1120</td><td>ACP Iyer</td><td>Supervisor</td><td>Pune City</td><td>—</td><td><span class="badge verified">Active</span></td><td><span class="btn sm ghost">Manage</span></td></tr>
+              <tr><td>TP-PUN-2301</td><td>SI Khan</td><td>Reviewer</td><td>PCMC</td><td>0</td><td><span class="badge grey">Invited</span></td><td><span class="btn sm ghost">Manage</span></td></tr>
+            </table>
+            <div class="card mt"><h4>Role permissions (RBAC)</h4><div class="small"><div class="list-row"><div class="grow">Reviewer</div><span>Review, verify, reject, issue challan</span></div><div class="list-row"><div class="grow">Supervisor</div><span>+ Analytics, disputes, officer mgmt</span></div><div class="list-row"><div class="grow">Admin</div><span>+ Configuration, jurisdictions</span></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="screen-label"><span class="screen-num">24</span>User / Officer Management</div>
+    <div class="screen-note">RBAC roles, jurisdiction assignment, productivity</div>
+  </div>
+
+  <!-- 25. Audit log -->
+  <div class="screen-wrap">
+    <div class="desktop">
+      <div class="browser-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">enforce.roadwatch.gov.in/audit</span></div>
+      <div class="admin-shell">
+        <div class="sidebar"><div class="brand">🚦 RoadWatch</div><div class="nav-item">📥 Reports Queue</div><div class="nav-item">🗺️ Map View</div><div class="nav-item">⚖️ Disputes</div><div class="nav-item">📊 Analytics</div><div class="nav-item">⚙️ Configuration</div><div class="nav-item">👮 Officers</div><div class="nav-item active">📜 Audit Log</div></div>
+        <div class="admin-main">
+          <div class="admin-topbar"><div class="title">Audit Log</div><div class="spacer"></div><span class="small">🔎 Filter by officer / action / date</span><button class="btn sm ghost">Export CSV</button></div>
+          <div class="admin-content">
+            <div class="info-box mb">🔒 Immutable log of every enforcement action — for compliance & legal defensibility.</div>
+            <table class="tbl">
+              <tr><th>Timestamp</th><th>Actor</th><th>Action</th><th>Entity</th><th>Details</th></tr>
+              <tr><td>19 Jul 14:20:11</td><td>TP-PUN-2291</td><td><span class="badge fined">Challan Issued</span></td><td>RW-084001</td><td>₹1,000 · Signal jump</td></tr>
+              <tr><td>19 Jul 14:05:02</td><td>TP-PUN-2291</td><td><span class="badge verified">Verified</span></td><td>RW-084001</td><td>Evidence accepted</td></tr>
+              <tr><td>19 Jul 11:32:44</td><td>TP-PUN-2288</td><td><span class="badge rejected">Rejected</span></td><td>RW-083500</td><td>Plate not visible</td></tr>
+              <tr><td>19 Jul 10:15:20</td><td>TP-PUN-1120</td><td><span class="badge grey">Overturned</span></td><td>CH-55044</td><td>Dispute upheld</td></tr>
+              <tr><td>19 Jul 09:02:00</td><td>TP-PUN-1120</td><td><span class="badge grey">Config Change</span></td><td>V03 fine</td><td>Updated 1,000→1,000–5,000</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="screen-label"><span class="screen-num">25</span>Audit Log Viewer</div>
+    <div class="screen-note">Immutable action trail for compliance</div>
+  </div>
+
+</div>
+<script src="flow.js"></script>
+</body>
+</html>

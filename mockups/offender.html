@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Offender (Vehicle Owner) — Mockups</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="page-header">
+  <a class="back" href="index.html">← All roles</a>
+  <h1>Offender (Vehicle Owner) — Challan & Dispute</h1>
+  <p>4 screens · Mobile web · Vehicle owner views the fine, sees the evidence, pays or disputes</p>
+</div>
+
+<div class="role-tabs">
+  <a href="index.html">Overview</a>
+  <a href="reporter.html">Reporter</a>
+  <a href="police.html">Police / Admin</a>
+  <a class="active" href="offender.html">Offender</a>
+</div>
+
+<div class="section-sub" style="padding-top:16px;">
+  Due-process flow for the fined vehicle owner. They receive an SMS with a link, can view the evidence used against them, pay online, or raise a dispute. Sample data only.
+</div>
+
+<div class="screens">
+
+  <!-- 26. Challan Lookup -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">🚦 Challan Lookup</div>
+      <div class="phone-body">
+        <div class="info-box mb">📩 You received an SMS: <i>"Traffic challan CH-55120 issued for MH14 CD 5678. View & pay: roadwatch.gov.in/c/55120"</i></div>
+        <div class="card">
+          <h4>Look up your challan</h4>
+          <div class="field"><label>Vehicle number</label><input class="input filled" value="MH 14 CD 5678"></div>
+          <div class="field"><label>Challan / Reference no.</label><input class="input filled" value="CH-55120"></div>
+          <button class="btn" data-goto="num:27">Search Challan</button>
+        </div>
+        <p class="small center mt">Or enter your registered mobile to see all challans for your vehicle.</p>
+        <div class="field"><input class="input" placeholder="+91 mobile number"></div>
+        <button class="btn ghost" data-goto="num:27">Get OTP & View All</button>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">26</span>Challan Lookup</div>
+    <div class="screen-note">By vehicle no. / reference from SMS link</div>
+  </div>
+
+  <!-- 27. Challan Detail + Evidence -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">← Challan CH-55120</div>
+      <div class="phone-body">
+        <div class="card" style="background:linear-gradient(120deg,#c7254e,#e0567a);color:#fff;border:none;">
+          <div class="small" style="color:#ffe0e8;">Amount due</div>
+          <div style="font-size:30px;font-weight:800;">₹ 1,000</div>
+          <div class="small">Due by 02 Aug 2026 · late fee applies after</div>
+        </div>
+        <div class="card tight">
+          <div class="list-row"><div class="grow"><div class="r-sub">Violation</div><div class="r-title">Signal / red-light jumping</div></div><span class="badge review">Unpaid</span></div>
+          <div class="list-row"><div class="grow"><div class="r-sub">Vehicle</div><div class="r-title">MH 14 CD 5678</div></div></div>
+          <div class="list-row"><div class="grow"><div class="r-sub">Date & location</div><div class="r-title">18 Jul, JM Road, Pune</div></div></div>
+          <div class="list-row"><div class="grow"><div class="r-sub">Issued by</div><div class="r-title">Insp. Deshmukh, Pune TP</div></div></div>
+        </div>
+        <h4>Evidence</h4>
+        <div class="media mid mb"><div>🖼️ Photo / 🎥 Video evidence</div><div class="meta">📍 JM Road · 📅 18 Jul 2026, 08:03 · Verified by officer</div></div>
+        <div class="small mb">🔒 The person who reported this remains anonymous.</div>
+        <button class="btn success" data-goto="num:28">Pay ₹1,000 Now</button>
+        <button class="btn ghost mt" data-goto="num:29">⚖️ I want to dispute this</button>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">27</span>Challan Detail + Evidence View</div>
+    <div class="screen-note">Transparency: offender sees the evidence; reporter stays anonymous</div>
+  </div>
+
+  <!-- 28. Payment -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">← Pay Challan</div>
+      <div class="phone-body">
+        <div class="card tight mb">
+          <div class="list-row"><div class="grow">Challan CH-55120</div><b>₹1,000</b></div>
+          <div class="list-row"><div class="grow">Processing fee</div><span>₹0</span></div>
+          <div class="list-row"><div class="grow"><b>Total</b></div><b>₹1,000</b></div>
+        </div>
+        <h4>Payment method</h4>
+        <div class="card tight">
+          <label class="list-row small"><input type="radio" name="pm" checked><div class="grow"> UPI (GPay / PhonePe / Paytm)</div>📱</label>
+          <label class="list-row small"><input type="radio" name="pm"><div class="grow"> Debit / Credit card</div>💳</label>
+          <label class="list-row small"><input type="radio" name="pm"><div class="grow"> Net banking</div>🏦</label>
+        </div>
+        <div class="field mt"><label>UPI ID</label><input class="input filled" value="skulkarni@okhdfc"></div>
+        <div class="info-box mb">Payment is processed via the official Govt e-Challan payment gateway.</div>
+        <button class="btn success">Pay ₹1,000 Securely</button>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">28</span>Payment</div>
+    <div class="screen-note">Online payment via e-Challan gateway</div>
+  </div>
+
+  <!-- 29. Dispute + tracking -->
+  <div class="screen-wrap">
+    <div class="phone"><div class="phone-screen">
+      <div class="statusbar"><span>9:41</span><span>📶 🔋</span></div>
+      <div class="appbar">← Dispute Challan</div>
+      <div class="phone-body">
+        <div class="media mid mb"><div>🖼️ Evidence in question</div></div>
+        <div class="field"><label>Reason for dispute *</label>
+          <select class="input filled"><option>I was not the driver at that time</option><option>The signal was yellow, not red</option><option>Wrong vehicle number recorded</option><option>Evidence does not show a violation</option><option>Other</option></select>
+        </div>
+        <div class="field"><label>Explanation *</label><textarea class="input" rows="3">The vehicle was being used by a family member that day. Attaching a statement.</textarea></div>
+        <div class="field"><label>Supporting document (optional)</label><div class="card tight small center">📎 Tap to attach file</div></div>
+        <button class="btn accent">Submit Dispute</button>
+
+        <div class="divider"></div>
+        <h4>Dispute status</h4>
+        <ul class="timeline">
+          <li class="done"><b>Dispute submitted</b><div class="t-time">19 Jul, 15:10</div></li>
+          <li class="active"><b>Under review by officer</b><div class="t-time">Assigned to ACP Iyer</div></li>
+          <li><b>Decision</b><div class="t-time">Upheld / Overturned — pending</div></li>
+        </ul>
+        <div class="info-box">You'll be notified by SMS once a decision is made. Payment is paused during review.</div>
+      </div>
+    </div></div>
+    <div class="screen-label"><span class="screen-num">29</span>Raise Dispute + Tracking</div>
+    <div class="screen-note">Due-process appeal with status timeline</div>
+  </div>
+
+</div>
+<script src="flow.js"></script>
+</body>
+</html>

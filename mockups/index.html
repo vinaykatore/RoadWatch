@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RoadWatch — Mock Screens Overview</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .hero { padding: 40px 32px; }
+  .role-cards { display:flex; gap:20px; flex-wrap:wrap; padding: 0 32px 40px; }
+  .role-card {
+    flex:1; min-width:280px; background:#fff; border:1px solid var(--line); border-radius:16px;
+    padding:22px; box-shadow:var(--shadow-sm); text-decoration:none; color:var(--ink); display:block;
+    transition: transform .12s, box-shadow .12s;
+  }
+  .role-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); text-decoration:none; }
+  .role-card .emoji { font-size:34px; }
+  .role-card h3 { margin:10px 0 4px; color:var(--primary); }
+  .role-card .cnt { display:inline-block; background:var(--primary); color:#fff; border-radius:999px; padding:3px 10px; font-size:12px; font-weight:700; }
+  .role-card ul { padding-left:18px; margin:12px 0 0; font-size:12.5px; color:var(--muted); }
+  .legend { display:flex; gap:8px; flex-wrap:wrap; padding: 0 32px 30px; }
+  .flow { padding: 0 32px 50px; }
+  .flow .steps { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  .flow .step { background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 14px; font-size:12.5px; }
+  .flow .arr { color:var(--muted); font-weight:700; }
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <h1>🚦 RoadWatch — Crowdsourced Traffic Violation Platform</h1>
+  <p>Interactive mock screens · 29 screens across 3 roles · Reference for the design & engineering team</p>
+</div>
+
+<div class="hero">
+  <div class="info-box" style="max-width:900px;">
+    These mockups translate the requirements document into visual, browser-viewable reference screens.
+    They are <b>low-fidelity</b> — showing layout, content, flow, and key states — not final visual design.
+    All data shown is sample data. Click a role below to view its screens.
+  </div>
+  <div class="success-box" style="max-width:900px;margin-top:12px;">
+    ▶ <b>Clickable prototype:</b> On any role page, click <b>“Play prototype”</b> (top bar) to step through the flow —
+    click the buttons, or anywhere on a screen, to advance. Or jump straight in:
+    <a href="reporter.html?play=1">Reporter flow</a> ·
+    <a href="police.html?play=1">Police flow</a> ·
+    <a href="offender.html?play=1">Offender flow</a>.
+  </div>
+</div>
+
+<div class="role-cards">
+  <a class="role-card" href="reporter.html">
+    <div class="emoji">📱</div>
+    <h3>Reporter (Citizen)</h3>
+    <span class="cnt">14 screens</span> · Mobile web (PWA)
+    <ul>
+      <li>Register / OTP login</li>
+      <li>Capture violation (in-app camera)</li>
+      <li>Submit with plate, location, type</li>
+      <li>Track status + trust score + rewards</li>
+    </ul>
+  </a>
+
+  <a class="role-card" href="police.html">
+    <div class="emoji">👮</div>
+    <h3>Police / Admin</h3>
+    <span class="cnt">11 screens</span> · Desktop portal
+    <ul>
+      <li>Reports queue & triage</li>
+      <li>Evidence review + Vahan verification</li>
+      <li>Issue challan / reject / duplicate</li>
+      <li>Disputes, analytics, config, audit</li>
+    </ul>
+  </a>
+
+  <a class="role-card" href="offender.html">
+    <div class="emoji">🚗</div>
+    <h3>Offender (Vehicle Owner)</h3>
+    <span class="cnt">4 screens</span> · Mobile web
+    <ul>
+      <li>Challan lookup (SMS link)</li>
+      <li>View evidence against them</li>
+      <li>Pay online</li>
+      <li>Raise & track dispute</li>
+    </ul>
+  </a>
+</div>
+
+<div class="section-title">End-to-end flow</div>
+<div class="flow">
+  <div class="steps">
+    <div class="step">📱 Citizen captures violation</div><span class="arr">→</span>
+    <div class="step">📤 Submits with evidence</div><span class="arr">→</span>
+    <div class="step">👮 Officer reviews & verifies</div><span class="arr">→</span>
+    <div class="step">🚗 Vahan lookup</div><span class="arr">→</span>
+    <div class="step">💸 Challan issued</div><span class="arr">→</span>
+    <div class="step">📩 Offender notified</div><span class="arr">→</span>
+    <div class="step">✅ Pay / ⚖️ Dispute</div>
+  </div>
+</div>
+
+<div class="section-title">Status legend</div>
+<div class="legend">
+  <span class="badge submitted">Submitted / New</span>
+  <span class="badge review">Under Review</span>
+  <span class="badge verified">Verified</span>
+  <span class="badge fined">Fine Issued</span>
+  <span class="badge paid">Paid</span>
+  <span class="badge rejected">Rejected</span>
+  <span class="badge grey">Duplicate / Other</span>
+</div>
+
+<div class="section-title">Key design principles reflected in these screens</div>
+<div class="section-sub" style="max-width:900px;padding-bottom:40px;">
+  <ul>
+    <li><b>Human-in-the-loop:</b> no fine is issued without officer approval.</li>
+    <li><b>Evidence integrity:</b> in-app capture, auto GPS + timestamp, hash verification shown to officer.</li>
+    <li><b>Reporter privacy:</b> reporter identity is masked from the offender everywhere.</li>
+    <li><b>Anti-abuse:</b> trust score, rejection reasons, duplicate checks, false-report warnings.</li>
+    <li><b>Due process:</b> offender can view evidence and dispute the challan.</li>
+    <li><b>Safety:</b> "do not report while driving" warnings on capture.</li>
+  </ul>
+  <p class="small">Source: <code>Traffic-Violation-Reporting-System-Requirements.md</code> (Section 10 — Screen List for Mockups).</p>
+</div>
+
+</body>
+</html>
